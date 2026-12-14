@@ -1,0 +1,19 @@
+PRACTICAL 2
+Course  : Fundamentals of Computer Science (26CSE0107)
+Student : Plaksha Sahajpal   Roll No: 2610991028   Group: G16
+University: Chitkara University, Punjab
+
+TITLE
+Basic Commands of Linux OS
+
+AIM
+To study and execute basic Linux commands for navigation, file manipulation, file viewing and locating commands.
+
+DETAILS
+- Navigation: ls (-l -a -la), cd.
+- File manipulation: cp, mv, rm.
+- Viewing: cat, cat -n, less.
+- Locating/description: whereis (-b -m -s), whatis.
+
+FILES IN THIS FOLDER
+Practical_2_commands.sh

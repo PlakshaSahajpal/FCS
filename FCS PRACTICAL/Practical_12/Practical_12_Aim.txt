@@ -1,0 +1,17 @@
+PRACTICAL 12
+Course  : Fundamentals of Computer Science (26CSE0107)
+Student : Plaksha Sahajpal   Roll No: 2610991028   Group: G16
+University: Chitkara University, Punjab
+
+TITLE
+Understanding Virtualization by Creating and Using a Virtual Machine
+
+AIM
+To understand virtualization by creating a VM in Oracle VirtualBox and installing Ubuntu as the guest OS.
+
+DETAILS
+- Terms: Host OS, Guest OS, Hypervisor, Virtual Disk.
+- VM name: Ubuntu_VM; install Ubuntu from ISO; run basic Linux commands inside the VM.
+
+FILES IN THIS FOLDER
+Practical_12_commands.sh

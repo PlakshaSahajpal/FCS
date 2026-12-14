@@ -1,0 +1,16 @@
+PRACTICAL 13
+Course  : Fundamentals of Computer Science (26CSE0107)
+Student : Plaksha Sahajpal   Roll No: 2610991028   Group: G16
+University: Chitkara University, Punjab
+
+TITLE
+Analysing System Performance using top, htop, vmstat, iostat and free
+
+AIM
+To analyse system performance by monitoring CPU utilisation, memory usage, disk activity and running processes.
+
+DETAILS
+- top / htop: processes and CPU; free: memory; vmstat: processes, memory, CPU; iostat (sysstat package): CPU and disk I/O.
+
+FILES IN THIS FOLDER
+Practical_13_commands.sh

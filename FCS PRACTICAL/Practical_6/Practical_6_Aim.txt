@@ -1,0 +1,20 @@
+PRACTICAL 6
+Course  : Fundamentals of Computer Science (26CSE0107)
+Student : Plaksha Sahajpal   Roll No: 2610991028   Group: G16
+University: Chitkara University, Punjab
+
+TITLE
+Linux Memory Management Commands and Memory Allocation System Calls
+
+AIM
+To study Linux memory-management commands and dynamic memory allocation using malloc() and sbrk().
+
+DETAILS
+- Commands: free (-h -m -g), vmstat (-s, 2 5, -d), ps -o pid,comm,%mem,rss,vsz -p $$.
+- malloc() allocates memory dynamically; free() releases it.
+- sbrk() changes the program break (data segment size).
+- Terms: PID, RSS, VSZ, %MEM, Swap.
+- Compile: gcc Practical_6.c -o memory    Run: ./memory
+
+FILES IN THIS FOLDER
+Practical_6.c (malloc demo), Practical_6_sbrk.c (sbrk demo)

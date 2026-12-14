@@ -1,0 +1,17 @@
+PRACTICAL 7
+Course  : Fundamentals of Computer Science (26CSE0107)
+Student : Plaksha Sahajpal   Roll No: 2610991028   Group: G16
+University: Chitkara University, Punjab
+
+TITLE
+Understanding Version Control and Performing Basic Git Operations
+
+AIM
+To understand version control and perform basic Git operations: init, add, commit and log.
+
+DETAILS
+- git config, git init, git status, git add, git commit -m, git log, git log --oneline, git show.
+- Two commits were made on README.txt to show history.
+
+FILES IN THIS FOLDER
+Practical_7_commands.sh

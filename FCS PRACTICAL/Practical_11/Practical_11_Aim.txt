@@ -1,0 +1,18 @@
+PRACTICAL 11
+Course  : Fundamentals of Computer Science (26CSE0107)
+Student : Plaksha Sahajpal   Roll No: 2610991028   Group: G16
+University: Chitkara University, Punjab
+
+TITLE
+Creating and Configuring a Cloud-Based Virtual Machine and Performing Basic Linux Operations
+
+AIM
+To create a Linux virtual machine on Amazon EC2, connect to it and perform basic Linux operations.
+
+DETAILS
+- Launch instance 'FCS-Linux-VM' (Amazon Linux, Free-Tier type), allow SSH, connect with EC2 Instance Connect.
+- Run system info, directory, file and resource commands.
+- Stop vs Terminate the instance after the practical.
+
+FILES IN THIS FOLDER
+Practical_11_commands.sh

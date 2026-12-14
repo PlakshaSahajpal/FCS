@@ -1,0 +1,19 @@
+PRACTICAL 4
+Course  : Fundamentals of Computer Science (26CSE0107)
+Student : Plaksha Sahajpal   Roll No: 2610991028   Group: G16
+University: Chitkara University, Punjab
+
+TITLE
+Execution of Basic and User Status Commands in Linux
+
+AIM
+To study Linux commands for user management, user status and system status.
+
+DETAILS
+- Basic: su, sudo, man, help, history.
+- User status: who, whoami, id (-u -g -G).
+- System status: uname, uptime, free, tty, cal, date, hostname.
+- Other: reboot (use PowerShell in WSL), clear.
+
+FILES IN THIS FOLDER
+Practical_4_commands.sh

@@ -1,0 +1,16 @@
+PRACTICAL 8
+Course  : Fundamentals of Computer Science (26CSE0107)
+Student : Plaksha Sahajpal   Roll No: 2610991028   Group: G16
+University: Chitkara University, Punjab
+
+TITLE
+Basic Linux Command-Line Operations
+
+AIM
+To perform basic Linux CLI operations: directory navigation, file management, file viewing and getting help.
+
+DETAILS
+- pwd, ls, cd; touch, cp, mv, rm, mkdir, rmdir; cat, less, head, tail; man, --help, whatis, help.
+
+FILES IN THIS FOLDER
+Practical_8_commands.sh

@@ -1,0 +1,17 @@
+PRACTICAL 10
+Course  : Fundamentals of Computer Science (26CSE0107)
+Student : Plaksha Sahajpal   Roll No: 2610991028   Group: G16
+University: Chitkara University, Punjab
+
+TITLE
+Understanding Cloud Computing, Service Models and Deployment Models
+
+AIM
+To understand cloud computing, its service models (IaaS, PaaS, SaaS) and deployment models (public, private, hybrid, community).
+
+DETAILS
+- IaaS: Amazon EC2 / Azure VMs / Google Compute Engine.  PaaS: Google App Engine, Heroku, Azure App Service.  SaaS: Gmail, Google Drive, Microsoft 365, Salesforce.
+- Hands-on: Google Drive (SaaS), Google Colab (PaaS), AWS EC2 exploration (IaaS, no instance launched).
+
+FILES IN THIS FOLDER
+Practical_10_cloud_activity.py (Colab program)

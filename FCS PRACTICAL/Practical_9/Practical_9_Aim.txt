@@ -1,0 +1,18 @@
+PRACTICAL 9
+Course  : Fundamentals of Computer Science (26CSE0107)
+Student : Plaksha Sahajpal   Roll No: 2610991028   Group: G16
+University: Chitkara University, Punjab
+
+TITLE
+Creating and Managing a GitHub Repository and Synchronizing Local and Remote Repositories
+
+AIM
+To create a GitHub repository, connect it to a local Git repository and synchronise using push, pull and fetch.
+
+DETAILS
+- git branch -M main, git remote add origin <URL>, git remote -v.
+- git push -u origin main, git push, git fetch origin, git pull origin main.
+- Repository used: Git_Practical.
+
+FILES IN THIS FOLDER
+Practical_9_commands.sh

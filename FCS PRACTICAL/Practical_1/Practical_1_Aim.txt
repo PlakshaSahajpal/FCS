@@ -1,0 +1,20 @@
+PRACTICAL 1
+Course  : Fundamentals of Computer Science (26CSE0107)
+Student : Plaksha Sahajpal   Roll No: 2610991028   Group: G16
+University: Chitkara University, Punjab
+
+TITLE
+Installation, Configuration & Customisation of Linux; Introduction to GCC; Time Stamping; Automation using Makefile
+
+AIM
+To install and configure Ubuntu (via WSL), compile and run C programs with GCC, study file timestamps, and automate compilation using a Makefile.
+
+DETAILS
+- Ubuntu installed with: wsl --install -d Ubuntu; packages updated with apt; build-essential installed (GCC, G++, make).
+- Customisation: aliases (alias ll='ls -la'), prompt, colours, working directory.
+- GCC: compile with 'gcc file.c' (a.out) or 'gcc file.c -o name'; run with ./name.
+- Timestamps: atime, mtime, ctime; viewed with stat; changed with touch -a -t / touch -m -t.
+- Makefile targets: all, main, run, clean (commands must be indented with a TAB).
+
+FILES IN THIS FOLDER
+Practical_1.c (Hello program), main.c + Makefile (make automation), Practical_1_commands.sh

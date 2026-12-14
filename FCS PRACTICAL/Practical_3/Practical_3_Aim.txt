@@ -1,0 +1,17 @@
+PRACTICAL 3
+Course  : Fundamentals of Computer Science (26CSE0107)
+Student : Plaksha Sahajpal   Roll No: 2610991028   Group: G16
+University: Chitkara University, Punjab
+
+TITLE
+Execution of Directory-Oriented Commands in Linux
+
+AIM
+To create, navigate, display and remove directories using Linux directory commands.
+
+DETAILS
+- cd (.. ~ / - -L -P), pwd (-L -P), mkdir (-p -v -m), rmdir (-p -v).
+- rmdir only removes EMPTY directories.
+
+FILES IN THIS FOLDER
+Practical_3_commands.sh
